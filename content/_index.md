@@ -38,6 +38,42 @@ To understand the whole ActivityPub stack as it is commonly implemented, also re
 
 {{% /box %}}
 
+## Why you should care
+
+{{% cards %}}
+
+{{%   card %}}
+
+## For developers
+
+* Reach people on an existing network, no need to start with 0 users
+* No dependence on a 3rd-party controlled platforms and their whims
+* Open, patent and royalty free
+
+{{%   /card %}}
+
+{{%   card %}}
+
+## For publishers
+
+* Make journalism followable
+* Direct relationships with readers
+* Reader engagement across platforms
+
+{{%   /card %}}
+
+{{%   card %}}
+
+## For you and me
+
+* Many interoperable platforms to choose from
+* Many without ads
+* No algorithms you don't want
+
+{{%   /card %}}
+
+{{% /cards %}}
+
 {{% box class="implementers" %}}
 
 ## Hey, Implementers!
@@ -87,7 +123,7 @@ Beyond  English:
 
 ### Libraries:
 
-* **[Fedify](https://fedify.dev)**: TypeScript federation framework 
+* **[Fedify](https://fedify.dev)**: TypeScript federation framework
 * **[Fedipub](https://fedipub.dev)**: Engine that brings ActivityPub to Ruby on Rails applications
 * **[ActivityPub for Elixir](https://github.com/bonfire-networks/activity_pub#activitypub-for-elixir)**: federation library for Phoenix apps
 
