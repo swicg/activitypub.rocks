@@ -37,6 +37,8 @@ To understand the whole ActivityPub stack as it is commonly implemented, also re
 
 </section>
 
+## Why you should care
+
 {{% cards %}}
 
 {{%   card %}}
@@ -51,7 +53,7 @@ To understand the whole ActivityPub stack as it is commonly implemented, also re
 
 {{%   card %}}
 
-## For news organizations
+## For publishers
 
 * Make journalism followable
 * Direct relationships with readers
