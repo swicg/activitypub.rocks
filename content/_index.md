@@ -26,9 +26,9 @@ Sounds exciting?  Dive in!
 
 | Name | Published standard | Ongoing work |
 |------|--------------------|-----------------------|
-| ActivityPub | [W3C Recommendation 23 January 2018](https://www.w3.org/TR/activitypub/) | [Latest editor's draft](https://w3c.github.io/activitypub/) |
-| ActivityStreams | [W3C Recommendation 23 May 2017](https://www.w3.org/TR/activitystreams-core/) | N/A |
-| Activity Vocabulary | [W3C Recommendation 23 May 2017](https://www.w3.org/TR/activitystreams-vocabulary/) | N/A |
+| ActivityPub | [W3C Recommendation 23 January 2018](https://www.w3.org/TR/activitypub/) | [Latest editor's draft (2026)](https://w3c.github.io/activitypub/) |
+| ActivityStreams | [W3C Recommendation 23 May 2017](https://www.w3.org/TR/activitystreams-core/) | [Latest editor's draft (2026)](https://w3c.github.io/activitystreams/) |
+| Activity Vocabulary | [W3C Recommendation 23 May 2017](https://www.w3.org/TR/activitystreams-vocabulary/) | (now part of the ActivityStreams draft) |
 
 To understand the whole ActivityPub stack as it is commonly implemented, also read:
 
