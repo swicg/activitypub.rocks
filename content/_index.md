@@ -30,7 +30,7 @@ Sounds exciting?  Dive in!
 | ActivityStreams | [W3C Recommendation 23 May 2017](https://www.w3.org/TR/activitystreams-core/) | N/A |
 | Activity Vocabulary | [W3C Recommendation 23 May 2017](https://www.w3.org/TR/activitystreams-vocabulary/) | N/A |
 
-To understand the whole ActivityPub stack as it is commonly implemented, also read:
+To understand the whole ActivityPub suite as it is commonly implemented, also read:
 
 * [ActivityPub and WebFinger](https://swicg.github.io/activitypub-webfinger/)
 * [ActivityPub and HTTP Signatures](https://swicg.github.io/activitypub-http-signature/)
@@ -172,8 +172,7 @@ Beyond  English:
 
 ## About this Site
 
-This site is maintained by the Web Task Force of the Social Community Group in the W3C,
-the current steward of the ActivityPub stack of standards.
+This site is maintained by the Web Task Force of the Social Community Group in the W3C.
 
 To learn more about the SocialCG and how to participate, go to its
 [home page](https://www.w3.org/community/socialcg/).
