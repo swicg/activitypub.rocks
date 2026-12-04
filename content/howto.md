@@ -49,7 +49,7 @@ Most decisions at the W3C are made by [consensus](https://www.w3.org/policies/pr
 - That there are no disagreeing responses or objections that haven't been integrated into the decision
 - That there is general agreement that it's better to move on with the decision than keep discussing
 
-For important decisions, the CG makes ***resolutions*** during in-person [meetings](#meetings).
+For important decisions, the CG makes ***resolutions*** during [meetings](#meetings). Decisions can also be initiated on the mailing list.
 
 All important decisions of the group are subject to a 14-day [call for consensus](https://swicg.github.io/charters/SocialWebCG-Charter-2025-02.html#calls-for-consensus). The chair or another responsible person posts to the [mailing list](#mailing-list) with [CfC] in the subject line, and participants have 14 days to object. If there are no unresolved objections after 14 days, the decision is treated as complete.
 
@@ -79,14 +79,14 @@ A list of the current task forces, their leads and their current deliverables is
 
 There are one or more elected [chairs](https://swicg.github.io/charters/SocialWebCG-Charter-2025-02.html#chair-selection) of the Social Web Community Group. Their main responsibilities are:
 
-- Scheduling CG and task force meetings on the [SocialCG calendar](https://www.w3.org/groups/cg/socialcg/calendar/)
+- Publishing CG and task force meetings on the [SocialCG calendar](https://www.w3.org/groups/cg/socialcg/calendar/)
 - Facilitating CG meetings
 - Facilitating [consensus](#consensus) decision making
 - Publishing draft and final [reports](#reports)
 
 Each [task force](#task-forces) has one or more leaders. Their main responsibilities are:
 
-- Scheduling task force meetings
+- Planning task force meetings
 - Facilitating task force meetings
 - Facilitating [consensus](#consensus) decision making
 - Reporting progress to the SocialCG in the monthly meeting
@@ -178,7 +178,7 @@ It's possible to chat or post notes as a "backchannel" in the Jitsi Meet interfa
 
 The W3C holds an annual in-person meeting for all its working groups and community groups called [TPAC](https://www.w3.org/news-events/tpac/). "TPAC" stands for "Technical Plenary and Advisory Committee".
 
-In-person meetings operate very much like other meetings; there is an agenda, minutes are kept, and the process is facilitated by the chair. There are two main advantages. First, in-person communications can engender some faster decision-making than
+In-person meetings operate very much like other meetings; there is an agenda, minutes are kept, and the process is facilitated by the chair. There are two main advantages. First, in-person communications can engender some faster decision-making than asynchronous discussions. Second, participants from other W3C groups often participate in in-person SocialCG meetings.
 
 If you're unable to attend the meeting in person, TPAC has a remote participation option with videoconferencing. Remote participants are equal participants in the conversation.
 
@@ -202,7 +202,7 @@ The [W3C wiki](https://www.w3.org/wiki/Main_Page) is a [MediaWiki](https://www.m
 
 There are sections on the wiki for the [SocialCG](https://www.w3.org/wiki/SocialCG) and the [Socialwg](https://www.w3.org/wiki/Socialwg) that list requirements for the ActivityPub and Activity Streams standards as well as the minutes for those groups's meetings.
 
-The wiki is not maintained and probably shouldn't be used except as a scratchpad. [GitHub](#github) has largely replaced it for collaboration. The three sections of the wiki that are actively used for ActivityPub and Activity Streams are the [ActivityPub errata](https://www.w3.org/wiki/ActivityPub_errata), the [ActivityPub Primer](https://www.w3.org/wiki/ActivityPub/Primer) and the [Activity Streams Primer](https://www.w3.org/wiki/Activity_Streams/Primer).
+The wiki is mostly not maintained and probably shouldn't be used except as a scratchpad. [GitHub](#github) has largely replaced it for collaboration. Exceptions are the three sections of the wiki that are actively used for ActivityPub and Activity Streams: the [ActivityPub errata](https://www.w3.org/wiki/ActivityPub_errata), the [ActivityPub Primer](https://www.w3.org/wiki/ActivityPub/Primer) and the [Activity Streams Primer](https://www.w3.org/wiki/Activity_Streams/Primer).
 
 ### Fediverse
 
