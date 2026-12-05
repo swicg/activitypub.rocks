@@ -172,7 +172,7 @@ All group meetings at the W3C are minuted -- that is, they have detailed notes t
 
 The minutes of SocialCG meetings are kept in the [meetings](https://github.com/swicg/meetings/) repository. The Chairs or the task force leads are responsible for adding the meeting minutes to the repository. Proposals in a meeting are usually marked with "PROPOSAL" and if consensus is reached, "RESOLVED". Meeting notes are kept in a directory that identifies the meeting, usually as `YYYY-MM-DD` with an optional suffix for the task force name.
 
-It's possible to chat or post notes as a "backchannel" in the Jitsi Meet interface. However, these notes aren't saved, and the scribe usually doesn't minute them. If something is important to get on the record, the chat poster or someone else should say them out loud.
+It's possible to chat or post notes as a "backchannel" in the Jitsi Meet interface. Chat messages are not saved automatically. If you want something from the chat to be on the record, say so in the chat, and the scribe or facilitator can add it to the minutes or read it out for you.
 
 ### In-person meetings
 
