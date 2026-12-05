@@ -258,7 +258,7 @@ The Working Group and the Community Group follow a [staging process](https://git
 
 The Working Group and the Community Group hold a joint meeting monthly.
 
-The Social Web Working Group has a [GitHub repository](https://github.com/w3c/socialwg/) for documents and issues. The ActivityPub specification has a repository at [https://github.com/w3c/activitypub/](https://github.com/w3c/socialwg/) and the Activity Streams specification is at [https://github.com/w3c/activitystreams/](https://github.com/w3c/activitystreams/).
+The Social Web Working Group has a [GitHub repository](https://github.com/w3c/socialwg) for documents and issues. The ActivityPub specification has a repository at <https://github.com/w3c/activitypub> and the Activity Streams specification is at <https://github.com/w3c/activitystreams>.
 
 There was an older Social Web Working Group which initially created ActivityPub and Activity Streams and which was disbanded in 2019. A new Social Web Working Group was [chartered in 2026](https://www.w3.org/2026/01/social-web-wg-charter.html).
 
