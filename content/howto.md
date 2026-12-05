@@ -137,7 +137,7 @@ Participating in the SocialCG means contributing to discussions, expressing opin
 
 Software developers and protocol architects are especially welcome. "Regular" users of ActivityPub-enabled software are also welcome, as well as community managers, moderators, researchers, and other interested people. Participants from other protocol ecosystems, like ATProto, are also welcome to participate.
 
-Most SocialCG communications are in English.
+Most SocialCG communications are in English. If English is not your first language, you are still welcome to participate. Imperfect English is fine, and it is fine to use a translator or similar tool to read and write messages.
 
 ### Mailing list
 
