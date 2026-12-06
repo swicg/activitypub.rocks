@@ -274,13 +274,27 @@ Mastodon is a member of the W3C, and Mastodon team members participate in the So
 
 The [Fediverse Enhancement Proposal](https://codeberg.org/fediverse/fep) ("FEP") process is a project loosely associated with the SocialCG. It is a collection of public domain (CC0) documents that define implementation or informational specifications for ActivityPub servers.
 
-Many SocialCG participants also participate in the FEP process, and vice versa. Some FEP participants don't want to be part of the SocialCG because of the requirements of the [Contributor License Agreement](#contributor-license-agreement), because many Big Tech companies are members of the W3C, because they don't like the centralised code repostiories like GitHub, or for other reasons.
+The SocialCG [agreed to support the FEP process](https://www.w3.org/2021/01/09-social-minutes.html#t02) in 2021:
 
-As specifications, the main difference between FEPs and SocialCG reports is that FEPs do not include a patent license in the way that W3C community group reports do.
-
-Authors of FEPs that want to include their work as inputs to SocialCG reports should first join the SocialCG, sign the CLA, then submit them themselves.
+> Resolution: The SocialCG should support the FEP (Fediverse Enhancement Proposal) process as a way of documenting extensions to the fediverse and encourage bringing FEP proposals for discussion to the SocialCG.
 
 There is some overlap in the areas of work of the SocialCG and certain FEPs.
+
+Some differences between the FEP process and the SocialCG report process:
+
+| Topic | SocialCG | FEP |
+| ----- | -------- | --- |
+| Forge | [GitHub](#github) | [Codeberg](https://codeberg.org/) |
+| Copyright license | [W3C Software and Document License](https://www.w3.org/copyright/software-license-2023/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Patent license | [W3C Community Contributor License Agreement](https://www.w3.org/community/about/process/cla/) | N/A |
+| Discussions | [SocialCG participation](#how-to-participate) | [SocialHub](https://socialhub.activitypub.rocks/) |
+| Format | [ReSpec](https://respec.org/docs/) | [CommonMark](https://spec.commonmark.org/0.29/) with [additional metadata and required sections](https://fediverse.codeberg.page/fep/fep/a4ed/#language-document-structure-and-format) |
+| Publishing server | w3.org | fediverse.codeberg.page |
+| Adoptable by SocialWG | yes | not directly |
+
+Many SocialCG members also participate in the FEP process.
+
+Authors of FEPs can include their work as inputs to SocialCG reports or SocialWG recommendations by joining the SocialCG, signing the CLA, and submitting them as input to the appropriate repository.
 
 ### Social Web Foundation
 
