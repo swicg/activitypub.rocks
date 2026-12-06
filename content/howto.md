@@ -278,7 +278,7 @@ Many SocialCG participants also participate in the FEP process, and vice versa. 
 
 As specifications, the main difference between FEPs and SocialCG reports is that FEPs do not include a patent license in the way that W3C community group reports do.
 
-Authors of FEPs that want to include their work as inputs to SocialCG reports should first join the SocialCG, sing the CLA, then submit them themselves.
+Authors of FEPs that want to include their work as inputs to SocialCG reports should first join the SocialCG, sign the CLA, then submit them themselves.
 
 There is some overlap in the areas of work of the SocialCG and certain FEPs.
 
