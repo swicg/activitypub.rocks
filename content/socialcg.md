@@ -8,7 +8,7 @@ The group is also called "The Social Web Incubator Community Group", "SocialCG",
 
 ## What it does
 
-The group identifies interoperability problems that require cooperation by ActivityPub developers and operators. The group primarily produces **documents** and **code** to help developers and administrators to cooperate.
+The group identifies interoperability problems on the open social web that require cooperation by developers and operators". The group primarily produces **documents** and **code** to help developers and administrators to cooperate.
 
 The Community Group **does not** directly maintain the [ActivityPub](https://www.w3.org/TR/activitypub/) or [Activity Streams](https://www.w3.org/TR/activitystreams-core/) standards; the [Social Web Working Group](https://www.w3.org/groups/wg/social/) ("the WG") does this.
 
