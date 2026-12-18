@@ -77,14 +77,14 @@ A list of the current task forces, their leads and their current deliverables is
 
 ### Leadership
 
-There are one or more elected [chairs](https://swicg.github.io/charters/SocialWebCG-Charter-2025-02.html#chair-selection) of the Social Web Community Group. Their main responsibilities are:
+There are one or more elected [chairs](https://swicg.github.io/charters/SocialWebCG-Charter-2025-02.html#chair-selection) of the Social Web Community Group. The current chairs of the CG are listed [on the home page](https://www.w3.org/community/socialcg/). Their main responsibilities are:
 
 - Publishing CG and task force meetings on the [SocialCG calendar](https://www.w3.org/groups/cg/socialcg/calendar/)
 - Facilitating CG meetings
 - Facilitating [consensus](#consensus) decision making
 - Publishing draft and final [reports](#reports)
 
-Each [task force](#task-forces) has one or more leaders. Their main responsibilities are:
+Each [task force](#task-forces) has one or more leaders. The current leaders of the task forces are listed [on the deliverables table](https://github.com/swicg/meetings/blob/main/DELIVERABLES-TASKFORCES.md). Their main responsibilities are:
 
 - Planning task force meetings
 - Facilitating task force meetings
