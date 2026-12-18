@@ -111,7 +111,7 @@ Reports have an editor or author who is responsible for writing and maintaining 
 
 ### W3C account
 
-To participate in the SocialCG, you need to have a W3C account. You can [register](https://www.w3.org/account/request/) for a new account with no charge.
+To participate in the SocialCG, you need to have a W3C account. You can [register](https://www.w3.org/account/request/) for a new account with no charge. New registrations are manually approved, and it can take hours or days to get a new account approved.
 
 ### Contributor License Agreement
 
